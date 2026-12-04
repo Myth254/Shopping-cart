@@ -2,6 +2,8 @@
 
 Nunua Tu is a small React shopping app for browsing products and managing a shopping cart. The name *Nunua Tu* means “just buy” in Swahili.
 
+#Link to live site: https://nunua-tu-online-shop.vercel.app/
+
 ## Screenshots
 
 ### Home page
