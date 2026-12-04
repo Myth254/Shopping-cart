@@ -1,16 +1,70 @@
-# React + Vite
+# Nunua Tu Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Nunua Tu is a small React shopping app for browsing products and managing a shopping cart. The name *Nunua Tu* means “just buy” in Swahili.
 
-Currently, two official plugins are available:
+## Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Home page
 
-## React Compiler
+![Nunua Tu home page](src/assets/homepage.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Shop page
 
-## Expanding the ESLint configuration
+![Nunua Tu shop page](src/assets/shoppage.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Cart page
+
+![Nunua Tu cart page](src/assets/cartpage.png)
+
+## Features
+
+- Browse products fetched from the [Fake Store API](https://fakestoreapi.com/products/).
+- Choose a quantity and add products to the cart, or use **Buy now** to go straight to the cart.
+- Adjust quantities, remove products, or clear the cart.
+- See the item count in the navigation and the cart total.
+- Product availability is used as a stock limit for quantity controls.
+
+## Getting started
+
+### Requirements
+
+- Node.js and npm
+- An internet connection to load products from Fake Store API
+
+### Install and run
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite in your terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server. |
+| `npm run build` | Create a production build in `dist/`. |
+| `npm run preview` | Preview the production build locally. |
+| `npm run lint` | Run ESLint. |
+| `npm test` | Run the Vitest test suite. |
+
+## Routes
+
+- `/` — Home page
+- `/shop-page` — Product catalog
+- `/cart-page` — Shopping cart and order total
+
+## Built with
+
+- React
+- React Router
+- Vite
+- Fake Store API
+- Lucide React icons
+- Vitest and React Testing Library
+
+## Notes
+
+Products are loaded from the Fake Store API when the shop page mounts. The cart is held in React context for the current app session; it is not saved between page reloads. Product data and prices come from the external API.
